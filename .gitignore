@@ -1,0 +1,37 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Executables
+simulator
+myos_kernel
+myos_bootloader
+myos_simulator
+
+# Debug symbols (macOS)
+*.dSYM/
+*.dSYM
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log 
